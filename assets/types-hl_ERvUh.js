@@ -1,0 +1,1 @@
+const n=["Sun","Moon","Mercury","Venus","Mars","Jupiter","Saturn","Uranus","Neptune","Pluto"],o={conjunction:{angle:0,orb:8},opposition:{angle:180,orb:8},trine:{angle:120,orb:7},square:{angle:90,orb:7},sextile:{angle:60,orb:5}};export{o as A,n as W};
